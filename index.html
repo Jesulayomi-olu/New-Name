@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New-Name | Unique Vacation Rentals & Stays</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       TOP NAVIGATION BAR
+       ========================================== -->
+  <header class="top-nav">
+    <!-- Brand Logo -->
+    <a href="#" class="logo" aria-label="New-Name Home">
+      <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+        <path d="M16 1c2 0 4.16 1.83 5.41 3.5 1.5 2 3.12 4.3 4.59 6.5A48.24 48.24 0 0 1 31 20a11 11 0 0 1-22 0c0-2.4 1.3-5.2 2.6-7.8l.2-.4.4-.8c1.3-2.6 2.7-5.2 4.4-8A6.81 6.81 0 0 1 16 1zm0 3c-1 0-2.3 1.3-3.4 3-1.6 2.6-3 5.1-4.2 7.6l-.4.8c-1.3 2.5-2.5 5-2.5 7.1a8.5 8.5 0 0 0 17 0c0-2.1-1.2-4.6-2.5-7.1l-.4-.8c-1.2-2.5-2.6-5-4.2-7.6-1.1-1.7-2.4-3-3.4-3zm0 9a4.5 4.5 0 1 1-4.5 4.5A4.5 4.5 0 0 1 16 13z"/>
+      </svg>
+      <span>New-Name</span>
+    </a>
+
+    <!-- Pill Search Bar (Where, When, Who) -->
+    <div class="search-bar-pill">
+      <div class="search-mobile-placeholder" style="display: none;">Start your search</div>
+      <div class="search-segments">
+        <div class="search-segment">
+          <span>Where</span>
+          <span>Search destinations</span>
+        </div>
+        <div class="search-segment">
+          <span>When</span>
+          <span>Add dates</span>
+        </div>
+        <div class="search-segment">
+          <span>Who</span>
+          <span>Add guests</span>
+        </div>
+      </div>
+      <button class="search-orb" aria-label="Search">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="4"><circle cx="14" cy="14" r="9"/><path d="m27 27-7.5-7.5"/></svg>
+      </button>
+    </div>
+
+    <!-- User Action Controls -->
+    <div class="user-actions">
+      <a href="#" class="host-link">Become a Host</a>
+      <button class="globe-btn" aria-label="Choose language and currency">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="16" cy="16" r="13"/><path d="M3 16h26M16 3a18.25 18.25 0 0 0 0 26 18.25 18.25 0 0 0 0-26"/><path d="M12 4a25 25 0 0 0-4 12 25 25 0 0 0 4 12m8-24a25 25 0 0 1 4 12 25 25 0 0 1-4 12"/></svg>
+      </button>
+      <button class="user-menu" aria-label="Main navigation menu">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3"><path d="M4 8h24M4 16h24M4 24h24"/></svg>
+        <div class="avatar-placeholder">U</div>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       CATEGORY NAVIGATION STRIP
+       ========================================== -->
+  <nav class="categories-container">
+    <div class="categories-strip">
+      <button class="category-tab active" data-category="all">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="10" height="10" rx="1.5"/><rect x="19" y="3" width="10" height="10" rx="1.5"/><rect x="3" y="19" width="10" height="10" rx="1.5"/><rect x="19" y="19" width="10" height="10" rx="1.5"/></svg>
+        <span>All Stays</span>
+      </button>
+      <button class="category-tab" data-category="beachfront">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 20c4-3 8-3 12 0s8 3 12 0 4-3 6-2m-32 5c4-3 8-3 12 0s8 3 12 0 4-3 6-2m-26-11c0-4 3-7 7-7s7 3 7 7"/></svg>
+        <span>Beachfront</span>
+      </button>
+      <button class="category-tab" data-category="cabins">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M16 3 2 13v15h28V13zm-8 25v-8h16v8m-12-8v8m8-8v8m-8-14v4m8-4v4"/></svg>
+        <span>Cabins</span>
+      </button>
+      <button class="category-tab" data-category="treehouses">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M16 2v20M8 12c0-4 4-6 8-6s8 2 8 6-4 6-8 6-8-2-8-6zm-4 8c0-3 6-5 12-5s12 2 12 5-6 5-12 5-12-2-12-5zm7 8h10"/></svg>
+        <span>Treehouses</span>
+      </button>
+      <button class="category-tab" data-category="desert">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M16 28V6m0 8c3 0 6-2 6-5V2M16 18c-3 0-6-2-6-5v-4M4 28c8-1 16-1 24 0"/></svg>
+        <span>Desert</span>
+      </button>
+      <button class="category-tab" data-category="lakeside">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 18s8-4 14 0 14 0 14 0M2 24s8-4 14 0 14 0 14 0M10 6c0 3 3 6 6 6s6-3 6-6-3-2-6-2-6 2-6 2z"/></svg>
+        <span>Lakeside</span>
+      </button>
+      <button class="category-tab" data-category="iconic">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 28V12c0-4 3-7 7-7s7 3 7 7v16m0-16c0-4 3-7 7-7s7 3 7 7v16M2 28h28"/></svg>
+        <span>Iconic Cities</span>
+      </button>
+    </div>
+
+    <button class="filters-btn" aria-label="Filters">
+      <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3"><circle cx="10" cy="8" r="3"/><circle cx="22" cy="16" r="3"/><circle cx="10" cy="24" r="3"/><path d="M2 8h5m6 0h17M2 16h17m6 0h5M2 24h5m6 0h17"/></svg>
+      <span>Filters</span>
+    </button>
+  </nav>
+
+  <!-- ==========================================
+       MAIN CONTENT - PROPERTY GRID
+       ========================================== -->
+  <main class="main-content">
+    <div class="property-grid" id="property-grid">
+      <!-- Cards dynamically inserted by JavaScript -->
+    </div>
+  </main>
+
+  <!-- ==========================================
+       DETAIL OVERLAY MODAL (POPUP VIEW)
+       ========================================== -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-container">
+      <!-- Header with Close Control -->
+      <header class="modal-header">
+        <button class="close-btn" id="modal-close" aria-label="Close details">
+          <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3.5"><path d="m6 6 20 20M26 6 6 26"/></svg>
+        </button>
+        <span style="font-weight: 600;">Stays details</span>
+        <div style="width: 36px;"></div> <!-- visual balancing spacer -->
+      </header>
+
+      <!-- Scrollable Main Modal Panel -->
+      <div class="modal-content">
+        <!-- Showcase Image Grid -->
+        <div class="detail-image-grid" id="detail-image-grid">
+          <!-- Filled by Javascript dynamically -->
+        </div>
+
+        <!-- Details & Sticky Reservation Row -->
+        <div class="detail-layout">
+          <!-- Left Specs Column -->
+          <div class="detail-left">
+            <div>
+              <h2 class="detail-title" id="detail-title">Spacious Lakeside Cottage</h2>
+              <p class="detail-subtitle" id="detail-subtitle">Zermatt, Switzerland · 142 reviews</p>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Host information Card -->
+            <div class="host-section">
+              <div class="host-avatar" id="host-avatar-initial">L</div>
+              <div class="host-info">
+                <h4 id="host-title">Hosted by Lars</h4>
+                <p id="host-meta">Superhost</p>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Laurel Rating Summary -->
+            <div class="laurel-rating-card" id="laurel-badge-container">
+              <!-- Rendered dynamically -->
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Description -->
+            <div class="detail-description">
+              <p id="detail-description-text" style="line-height: 1.5; color: var(--color-body);"></p>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Amenities -->
+            <div class="amenities-section">
+              <h3>What this place offers</h3>
+              <div class="amenities-grid" id="amenities-grid">
+                <!-- Rendered dynamically -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Reservation Rail -->
+          <div class="detail-right">
+            <div class="reservation-card">
+              <h3 class="res-price-header"><span id="res-night-price">$245</span> <small>night</small></h3>
+              
+              <!-- Check-In Inputs -->
+              <div class="res-inputs">
+                <div class="res-date-inputs">
+                  <div class="res-date-field">
+                    <label for="res-checkin">Check-in</label>
+                    <input type="date" id="res-checkin">
+                  </div>
+                  <div class="res-date-field">
+                    <label for="res-checkout">Checkout</label>
+                    <input type="date" id="res-checkout">
+                  </div>
+                </div>
+                <div class="res-guest-select">
+                  <label for="res-guests">Guests</label>
+                  <select id="res-guests">
+                    <option value="1 guest">1 guest</option>
+                    <option value="2 guests" selected>2 guests</option>
+                    <option value="3 guests">3 guests</option>
+                    <option value="4 guests">4 guests</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Action Call to Action -->
+              <button class="reserve-btn" onclick="handleMockReservation()">Reserve</button>
+              <p class="res-calculation-note">You won't be charged yet</p>
+
+              <!-- Fees Calculation Breakdown -->
+              <div class="res-price-breakdown">
+                <div class="calc-line">
+                  <span id="calc-rent-label">$245 x 5 nights</span>
+                  <span id="calc-rent-total">$1,225</span>
+                </div>
+                <div class="calc-line">
+                  <span>Cleaning fee</span>
+                  <span id="calc-clean-total">$85</span>
+                </div>
+                <div class="calc-line">
+                  <span>Service fee</span>
+                  <span id="calc-service-total">$147</span>
+                </div>
+                <div class="calc-line total">
+                  <span>Total before taxes</span>
+                  <span id="calc-overall-total">$1,457</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       SITE FOOTER
+       ========================================== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-column">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">AirCover</a></li>
+          <li><a href="#">Anti-discrimination</a></li>
+          <li><a href="#">Disability support</a></li>
+          <li><a href="#">Cancellation options</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Hosting</h4>
+        <ul>
+          <li><a href="#">Become a host</a></li>
+          <li><a href="#">AirCover for Hosts</a></li>
+          <li><a href="#">Hosting resources</a></li>
+          <li><a href="#">Community forum</a></li>
+          <li><a href="#">Hosting responsibly</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>New-Name</h4>
+        <ul>
+          <li><a href="#">Newsroom</a></li>
+          <li><a href="#">New features</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Investors</a></li>
+          <li><a href="#">Gift cards</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-left">
+        <span>© 2026 New-Name, Inc.</span>
+        <span>·</span>
+        <a href="#">Terms</a>
+        <span>·</span>
+        <a href="#">Sitemap</a>
+        <span>·</span>
+        <a href="#">Privacy</a>
+      </div>
+      <div class="footer-right">
+        <button aria-label="English (US)">
+          <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="16" cy="16" r="13"/><path d="M3 16h26M16 3a18.25 18.25 0 0 0 0 26 18.25 18.25 0 0 0 0-26"/></svg>
+          English (US)
+        </button>
+        <button aria-label="USD">$ USD</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
