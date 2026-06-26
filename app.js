@@ -1,117 +1,114 @@
 // ==========================================
-// MOCK DATABASE OF PROPERTY LISTINGS
+// MOCK DATABASE OF APPAREL PRODUCTS
 // ==========================================
 const listings = [
   {
     id: 1,
-    title: "Eco Beachfront Villa",
-    location: "Fethiye, Turkey",
-    category: "beachfront",
-    description: "Nestled directly on the Mediterranean coastline, this solar-powered sanctuary features panoramic ocean views, private beach access, and a custom infinity pool. Perfect for travelers seeking a generous canvas of ocean blue and serene privacy.",
-    hostName: "Ayla",
-    hostStatus: "Superhost",
+    title: "Structured Linen Blazer",
+    location: "Summer '26 Collection",
+    category: "blazers",
+    description: "Tailored to a structured silhouette from premium mid-weight linen, this signature blazer combines seasonal breathability with a sharp contour. Features clean horn-effect buttons, double-vented back folds, and an unlined interior for comfortable drape.",
+    hostName: "Marcus",
+    hostStatus: "Lead Product Designer",
     price: 245,
     rating: 4.88,
-    reviewsCount: 142,
-    cleaningFee: 85,
+    reviewsCount: 182,
+    cleaningFee: 10, // Used as default shipping flat rate
     images: [
-      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1548624149-f7b31603f13f?w=800&auto=format&fit=crop"
     ],
-    amenities: ["Private Beach Access", "Solar Infinity Pool", "High-speed Wi-Fi", "Dedicated Workspace", "Outdoor Rain Shower", "Kitchenette"]
+    amenities: ["100% Belgian Linen", "Horn-effect Buttons", "Double-vented back", "Structured shoulder pads", "Internal utility pocket", "Dry clean only"]
   },
   {
     id: 2,
-    title: "Alpine A-Frame Cabin",
-    location: "Zermatt, Switzerland",
-    category: "cabins",
-    description: "A cozy timber A-frame retreat resting underneath the Matterhorn peak. Wake up to direct alpine views, soak in the wood-fired hot tub, and enjoy a curated fireplace loft designed to help you slow down.",
-    hostName: "Lars",
-    hostStatus: "Guest Favorite",
-    price: 310,
-    rating: 4.95,
-    reviewsCount: 88,
-    cleaningFee: 100,
+    title: "Classic Trench Coat",
+    location: "Summer '26 Collection",
+    category: "new-in",
+    description: "Constructed from tightly woven organic cotton gabardine, this classic double-breasted trench is water-resistant and durable. Finished with traditional storm flaps, a removable waist belt, and signature sleeve buckles.",
+    hostName: "Elena",
+    hostStatus: "Tailoring Specialist",
+    price: 320,
+    rating: 4.96,
+    reviewsCount: 64,
+    cleaningFee: 10,
     images: [
-      "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1449034446853-66c86144b0ad?w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=800&auto=format&fit=crop"
     ],
-    amenities: ["Wood-fired Hot Tub", "Stone Fireplace", "Mountain-view Deck", "Ski-in / Ski-out Access", "Espresso Machine", "Heated Floors"]
+    amenities: ["Water-resistant Gabardine", "Removable buckle belt", "Traditional storm flaps", "Solid horn buttons", "Deep welt pockets", "Premium viscose yoke lining"]
   },
   {
     id: 3,
-    title: "Canopy Loft Treehouse",
-    location: "Portland, Oregon",
-    category: "treehouses",
-    description: "Suspended 30 feet in the air amidst giant Douglas firs, this modern architectural treehouse offers floor-to-ceiling forest windows, a wrap-around cedar deck, and suspension bridge walkways.",
-    hostName: "Julian",
-    hostStatus: "Superhost",
-    price: 180,
-    rating: 4.79,
-    reviewsCount: 210,
-    cleaningFee: 60,
+    title: "Ribbed Wool Knit Vest",
+    location: "Core Essentials",
+    category: "knitwear",
+    description: "Woven from 100% fine merino wool, this sleeveless knit vest features a relaxed V-neck outline and side-split hemlines. A versatile layering piece designed to wear solo or over crisp poplin shirts.",
+    hostName: "Lukas",
+    hostStatus: "Knitwear Director",
+    price: 110,
+    rating: 4.78,
+    reviewsCount: 95,
+    cleaningFee: 10,
     images: [
-      "https://images.unsplash.com/photo-1508193638397-1c4234db14d8?w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=800&auto=format&fit=crop"
     ],
-    amenities: ["Suspension Bridge Access", "Skylight Bedroom Loft", "Cedar Balcony", "Marshall Bluetooth Speaker", "Organic Coffee Bar", "Firepit Area"]
+    amenities: ["100% Merino Wool", "Ribbed V-neck border", "Relaxed silhouette lines", "Side slit hem details", "Chunky 7-gauge knit", "Hand wash cold"]
   },
   {
     id: 4,
-    title: "Desert Dome Oasis",
-    location: "Joshua Tree, California",
-    category: "desert",
-    description: "An architectural dome structure offering an immersive star-gazing experience in the Mojave desert. Watch the Milky Way from your sky dome, cool off in the stock tank plunge pool, and gather under the desert stars.",
-    hostName: "Kira",
-    hostStatus: "Guest Favorite",
-    price: 290,
-    rating: 4.91,
-    reviewsCount: 304,
-    cleaningFee: 95,
+    title: "Minimalist Silk Dress",
+    location: "Limited Edition",
+    category: "dresses",
+    description: "Crafted from rich 19-momme Mulberry silk, this slip dress is cut on the bias to hug body contours with fluid grace. Completed with delicate adjustable spaghetti straps, a soft V-neckline, and clean French seams.",
+    hostName: "Sophia",
+    hostStatus: "Creative Director",
+    price: 280,
+    rating: 4.92,
+    reviewsCount: 114,
+    cleaningFee: 10,
     images: [
-      "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=800&auto=format&fit=crop"
     ],
-    amenities: ["Stargazing Sky Dome", "Stock Tank Plunge Pool", "Outdoor Gas Firepit", "Hammock Pavilion", "Solar Power Grid", "Air Conditioning"]
+    amenities: ["100% Mulberry Silk", "Fluid bias-cut drape", "French seam finishes", "Adjustable shoulder straps", "Low V-back line", "Mid-calf length"]
   },
   {
     id: 5,
-    title: "Lakeside Sunset Cottage",
-    location: "Lake Kawaguchi, Japan",
-    category: "lakeside",
-    description: "A peaceful cottage sitting on the water's edge of Lake Kawaguchi. Offering clear views of Mt. Fuji, a private fishing dock, and traditional wood treatments blended with minimalist Scandinavian styling.",
-    hostName: "Kenji",
-    hostStatus: "Superhost",
-    price: 215,
-    rating: 4.86,
-    reviewsCount: 92,
-    cleaningFee: 75,
+    title: "Leather Sling Bag",
+    location: "Core Essentials",
+    category: "accessories",
+    description: "Handcrafted from full-grain vegetable-tanned leather, this sling bag features solid brass buckles and an adjustable strap for styling across the torso. Lined in soft microfiber suede with a secure internal card pocket.",
+    hostName: "Mateo",
+    hostStatus: "Leather Craftsman",
+    price: 195,
+    rating: 4.85,
+    reviewsCount: 76,
+    cleaningFee: 10,
     images: [
-      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&auto=format&fit=crop"
     ],
-    amenities: ["Private Fishing Dock", "Mt. Fuji Views", "Outdoor Onsen Bath", "Traditional Tatami Tea Room", "Kayaks Included", "Bose Audio System"]
+    amenities: ["Vegetable-tanned leather", "Solid brass details", "Crossbody adjustable strap", "Microfiber suede lining", "Internal card pocket", "YKK metal zipper"]
   },
   {
     id: 6,
-    title: "Mid-Century Luxury Loft",
-    location: "Brooklyn, New York",
-    category: "iconic",
-    description: "A sprawling industrial loft located in DUMBO, Brooklyn. Featuring custom mid-century furnishings, exposed original brickwork, an art collector's gallery wall, and a terrace framing the Manhattan Bridge.",
-    hostName: "Marcus",
-    hostStatus: "Superhost",
-    price: 350,
-    rating: 4.82,
-    reviewsCount: 176,
-    cleaningFee: 120,
+    title: "Tailored Pleated Trouser",
+    location: "Summer '26 Collection",
+    category: "new-in",
+    description: "Blending structured formal draping with casual linen texture, these pleated pants offer a high-rise waistline, relaxed wide legs, and deep slanted side pockets. Ideal for effortless day-to-night transitions.",
+    hostName: "Elena",
+    hostStatus: "Tailoring Specialist",
+    price: 165,
+    rating: 4.89,
+    reviewsCount: 120,
+    cleaningFee: 10,
     images: [
-      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=800&auto=format&fit=crop"
     ],
-    amenities: ["Private Skyline Terrace", "Exposed Brick Hearth", "Professional Kitchen", "Sonos Multi-room Sound", "Soaking Tub", "In-unit Washer/Dryer"]
+    amenities: ["Viscose-linen weave", "High-rise pleated front", "Wide relaxed trousers leg", "Dual side slash pockets", "Belt loops", "Dry clean only"]
   }
 ];
 
@@ -119,6 +116,7 @@ const listings = [
 let activeCategory = "all";
 let savedListings = JSON.parse(localStorage.getItem("savedListings")) || [];
 let activeListingDetail = null;
+let activeSize = "M"; // Default selection
 
 // ==========================================
 // RENDERING SYSTEM & CAROUSEL UTILITIES
@@ -131,10 +129,10 @@ function renderPropertyCards(filteredCategory = "all") {
   
   const displayListings = filteredCategory === "all" 
     ? listings 
-    : listings.filter(item => item.category === filteredCategory);
+    : listings.filter(item => item.category === filteredCategory || (filteredCategory === "new-in" && item.category === "new-in"));
 
   if (displayListings.length === 0) {
-    gridContainer.innerHTML = `<div style="grid-column: 1/-1; text-align: center; padding: 48px; color: var(--color-muted);">No listings available in this category yet.</div>`;
+    gridContainer.innerHTML = `<div style="grid-column: 1/-1; text-align: center; padding: 48px; color: var(--color-muted);">No products available in this category yet.</div>`;
     return;
   }
 
@@ -158,10 +156,11 @@ function renderPropertyCards(filteredCategory = "all") {
 
     card.innerHTML = `
       <div class="image-container">
-        <!-- Guest Favorite Tag -->
-        ${property.hostStatus === "Guest Favorite" ? `<div class="guest-favorite-badge">Guest Favorite</div>` : ""}
+        <!-- Badge Tag -->
+        ${property.id === 1 || property.id === 4 ? `<div class="guest-favorite-badge">Bestseller</div>` : ""}
+        ${property.id === 2 ? `<div class="guest-favorite-badge">New Season</div>` : ""}
         
-        <!-- Wishlist Button -->
+        <!-- Wishlist Heart Button -->
         <button class="wishlist-btn ${isSaved ? 'saved' : ''}" aria-label="Save to wishlist" onclick="event.stopPropagation(); toggleWishlist(${property.id})">
           <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="24" height="24">
             <path d="m16 28c7-4.73 14-10 14-17a6.78 6.78 0 0 0 -6.8-6.8c-3.47 0-5.63 2.12-7.2 4-1.57-1.88-3.73-4-7.2-4a6.78 6.78 0 0 0 -6.8 6.8c0 7 7 12.27 14 17z"/>
@@ -198,7 +197,7 @@ function renderPropertyCards(filteredCategory = "all") {
           </div>
         </div>
         <p class="property-meta">${property.location}</p>
-        <p class="property-price"><span>$${property.price}</span> night</p>
+        <p class="property-price"><span>$${property.price}</span> USD</p>
       </div>
     `;
     gridContainer.appendChild(card);
@@ -221,7 +220,6 @@ function handleCarouselShift(btn, direction) {
   carousel.dataset.currentIdx = currentIdx;
   carousel.style.transform = `translateX(-${currentIdx * 100}%)`;
   
-  // Update indicator dots active class
   indicators.forEach((indicator, idx) => {
     if (idx === currentIdx) {
       indicator.classList.add("active");
@@ -241,7 +239,6 @@ function toggleWishlist(propertyId) {
   
   localStorage.setItem("savedListings", JSON.stringify(savedListings));
   
-  // Find card and toggle CSS saved class directly
   const card = document.querySelector(`.property-card[data-id="${propertyId}"]`);
   if (card) {
     const heart = card.querySelector(".wishlist-btn");
@@ -263,7 +260,7 @@ function openDetailView(propertyId) {
   activeListingDetail = property;
   document.body.style.overflow = "hidden"; // Disable background scrolling
 
-  // Populate detail grid photos (up to 3)
+  // Populate detail grid photos (up to 2)
   const detailImageGrid = document.getElementById("detail-image-grid");
   detailImageGrid.innerHTML = `
     <div class="detail-img-wrapper hero">
@@ -273,14 +270,15 @@ function openDetailView(propertyId) {
       <div class="detail-img-wrapper">
         <img src="${property.images[1]}" alt="${property.title}">
       </div>
-    ` : ""}
-    ${property.images[2] ? `
       <div class="detail-img-wrapper">
-        <img src="${property.images[2]}" alt="${property.title}">
+        <img src="${property.images[0]}" alt="${property.title}" style="filter: brightness(0.8) contrast(1.15);">
       </div>
     ` : `
       <div class="detail-img-wrapper">
-        <img src="${property.images[0]}" alt="${property.title}" style="filter: brightness(0.85);">
+        <img src="${property.images[0]}" alt="${property.title}" style="filter: brightness(0.9);">
+      </div>
+      <div class="detail-img-wrapper">
+        <img src="${property.images[0]}" alt="${property.title}" style="filter: grayscale(1) brightness(0.95);">
       </div>
     `}
   `;
@@ -289,7 +287,7 @@ function openDetailView(propertyId) {
   document.getElementById("detail-title").innerText = property.title;
   document.getElementById("detail-subtitle").innerText = `${property.location} · ${property.reviewsCount} reviews`;
   document.getElementById("host-avatar-initial").innerText = property.hostName.charAt(0);
-  document.getElementById("host-title").innerText = `Hosted by ${property.hostName}`;
+  document.getElementById("host-title").innerText = `Curated by ${property.hostName}`;
   document.getElementById("host-meta").innerText = `${property.hostStatus}`;
   document.getElementById("detail-description-text").innerText = property.description;
 
@@ -301,12 +299,12 @@ function openDetailView(propertyId) {
       <span class="laurel-rating-score">${property.rating.toFixed(2)}</span>
       <svg class="laurel-wreath" viewBox="0 0 32 48" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2.5" style="transform: scaleX(-1);"><path d="M4 12c4 6 2 20 12 24m-12-24c4-1 8 2 8 8s-3 8-8 8m24-16c-4 6-2 20-12 24m12-24c-4-1-8 2-8 8s3 8 8 8"/></svg>
     </div>
-    <div class="laurel-text">Guest Favorite</div>
+    <div class="laurel-text">Top Rated Pick</div>
   `;
 
-  // Render Amenities list
-  const amenitiesListContainer = document.getElementById("amenities-grid");
-  amenitiesListContainer.innerHTML = "";
+  // Render Amenities (Fabric details)
+  const amenitiesGrid = document.getElementById("amenities-grid");
+  amenitiesGrid.innerHTML = "";
   property.amenities.forEach(amenity => {
     const row = document.createElement("div");
     row.className = "amenity-row";
@@ -314,22 +312,25 @@ function openDetailView(propertyId) {
       <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="16" cy="16" r="12"/></svg>
       <span>${amenity}</span>
     `;
-    amenitiesListContainer.appendChild(row);
+    amenitiesGrid.appendChild(row);
   });
 
-  // Populate Right Column Booking Details
+  // Populate Right Column Price
   document.getElementById("res-night-price").innerText = `$${property.price}`;
   
-  // Set default dates
-  const today = new Date();
-  const nextWeek = new Date();
-  nextWeek.setDate(today.getDate() + 5);
+  // Reset active size to M
+  activeSize = "M";
+  const sizeButtons = document.querySelectorAll(".size-btn");
+  sizeButtons.forEach(btn => {
+    if (btn.dataset.size === "M") {
+      btn.classList.add("active");
+    } else {
+      btn.classList.remove("active");
+    }
+  });
 
-  const checkinInput = document.getElementById("res-checkin");
-  const checkoutInput = document.getElementById("res-checkout");
-
-  checkinInput.value = today.toISOString().split('T')[0];
-  checkoutInput.value = nextWeek.toISOString().split('T')[0];
+  // Reset quantity to 1
+  document.getElementById("res-guests").value = "1";
 
   calculateBookingFees();
   modalOverlay.style.display = "flex";
@@ -346,45 +347,51 @@ modalOverlay.addEventListener("click", (e) => {
   if (e.target === modalOverlay) closeDetailView();
 });
 
+// Sizing button event listeners
+document.addEventListener("DOMContentLoaded", () => {
+  const sizeGrid = document.getElementById("res-size-grid");
+  if (sizeGrid) {
+    sizeGrid.addEventListener("click", (e) => {
+      const btn = e.target.closest(".size-btn");
+      if (btn) {
+        document.querySelectorAll(".size-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeSize = btn.dataset.size;
+      }
+    });
+  }
+});
+
 // Calculate Reservation Costs
 function calculateBookingFees() {
   if (!activeListingDetail) return;
 
-  const checkinVal = new Date(document.getElementById("res-checkin").value);
-  const checkoutVal = new Date(document.getElementById("res-checkout").value);
-
-  // Time diff calculations
-  const diffTime = Math.abs(checkoutVal - checkinVal);
-  let diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
-  
-  if (isNaN(diffDays) || diffDays <= 0) {
-    diffDays = 1; // Safeguard fallback
-  }
-
+  const qty = parseInt(document.getElementById("res-guests").value) || 1;
   const baseRate = activeListingDetail.price;
-  const rawRent = baseRate * diffDays;
-  const serviceFee = Math.round(rawRent * 0.12);
-  const cleaning = activeListingDetail.cleaningFee;
-  const total = rawRent + serviceFee + cleaning;
+  const subtotal = baseRate * qty;
+  
+  // Shipping logic: free shipping over $150, else flat $10
+  const shipping = subtotal >= 150 ? 0 : 10;
+  const tax = subtotal * 0.08;
+  const total = subtotal + shipping + tax;
 
-  document.getElementById("calc-rent-label").innerText = `$${baseRate} x ${diffDays} nights`;
-  document.getElementById("calc-rent-total").innerText = `$${rawRent}`;
-  document.getElementById("calc-clean-total").innerText = `$${cleaning}`;
-  document.getElementById("calc-service-total").innerText = `$${serviceFee}`;
-  document.getElementById("calc-overall-total").innerText = `$${total}`;
+  document.getElementById("calc-rent-label").innerText = `${qty} item${qty > 1 ? 's' : ''}`;
+  document.getElementById("calc-rent-total").innerText = `$${subtotal}`;
+  document.getElementById("calc-clean-total").innerText = shipping === 0 ? "Free" : `$${shipping}`;
+  document.getElementById("calc-service-total").innerText = `$${tax.toFixed(2)}`;
+  document.getElementById("calc-overall-total").innerText = `$${total.toFixed(2)}`;
 }
 
-// Attach date inputs changes
-document.getElementById("res-checkin").addEventListener("change", calculateBookingFees);
-document.getElementById("res-checkout").addEventListener("change", calculateBookingFees);
+// Attach quantity changes
+document.getElementById("res-guests").addEventListener("change", calculateBookingFees);
 
 function handleMockReservation() {
   if (!activeListingDetail) return;
   
-  const guestCount = document.getElementById("res-guests").value;
+  const qty = document.getElementById("res-guests").value;
   const total = document.getElementById("calc-overall-total").innerText;
   
-  alert(`Reservation Confirmed! \nListing: ${activeListingDetail.title}\nGuests: ${guestCount}\nCost Total: ${total}\n\nThank you for booking with New-Name!`);
+  alert(`Item Added to Bag! \n\nProduct: ${activeListingDetail.title}\nSize: ${activeSize}\nQuantity: ${qty}\nTotal Cost: ${total}\n\nThank you for shopping with New-Name!`);
   closeDetailView();
 }
 
